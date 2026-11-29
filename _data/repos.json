@@ -1,5 +1,18 @@
 [
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
     "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
     "isArchived": false,
@@ -61,19 +74,6 @@
     "repositoryTopics": null,
     "slug": "rails_error_dashboard",
     "url": "https://github.com/gundestrup/rails_error_dashboard",
-    "version": null
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
     "version": null
   },
   {
