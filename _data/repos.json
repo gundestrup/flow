@@ -1,5 +1,56 @@
 [
   {
+    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
+    "isArchived": false,
+    "name": "jekyll-compress-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "brotli"
+      },
+      {
+        "name": "compression"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "zstd"
+      },
+      {
+        "name": "gzip"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "jekyll-compress-flow",
+    "url": "https://github.com/gundestrup/jekyll-compress-flow",
+    "version": "v0.2.2"
+  },
+  {
+    "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
+    "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
+    "isArchived": false,
+    "name": "rails_error_dashboard",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": null,
+    "slug": "rails_error_dashboard",
+    "url": "https://github.com/gundestrup/rails_error_dashboard",
+    "version": null
+  },
+  {
     "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
     "homepageUrl": "",
     "isArchived": false,
@@ -11,6 +62,88 @@
     "slug": "knowledge-base-mcp-server",
     "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
     "version": null
+  },
+  {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "website-vitals-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "chrome-devtools-protocol"
+      },
+      {
+        "name": "chromedp"
+      },
+      {
+        "name": "core-web-vitals"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "http3"
+      },
+      {
+        "name": "lighthouse"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "monitoring"
+      },
+      {
+        "name": "pagespeed-insights"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "web-performance"
+      }
+    ],
+    "slug": "website-vitals-flow",
+    "url": "https://github.com/gundestrup/website-vitals-flow",
+    "version": "v0.2.1"
   },
   {
     "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
@@ -110,63 +243,17 @@
     "version": "1.4.15"
   },
   {
-    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
+    "description": "Borg-Collective Flow software overview",
     "homepageUrl": "",
     "isArchived": false,
-    "name": "website-vitals-flow",
+    "name": "flow",
     "primaryLanguage": {
-      "name": "Go"
+      "name": "CSS"
     },
-    "repositoryTopics": [
-      {
-        "name": "chrome-devtools-protocol"
-      },
-      {
-        "name": "chromedp"
-      },
-      {
-        "name": "core-web-vitals"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "http3"
-      },
-      {
-        "name": "lighthouse"
-      },
-      {
-        "name": "mcp"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "monitoring"
-      },
-      {
-        "name": "pagespeed-insights"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "web-performance"
-      }
-    ],
-    "slug": "website-vitals-flow",
-    "url": "https://github.com/gundestrup/website-vitals-flow",
-    "version": "v0.2.1"
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
   },
   {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
@@ -611,44 +698,6 @@
     "version": "v0.6.0"
   },
   {
-    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
-    "isArchived": false,
-    "name": "jekyll-compress-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "brotli"
-      },
-      {
-        "name": "compression"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "zstd"
-      },
-      {
-        "name": "gzip"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "jekyll-compress-flow",
-    "url": "https://github.com/gundestrup/jekyll-compress-flow",
-    "version": "v0.2.2"
-  },
-  {
     "description": "Jekyll Themes using Bulma and Alpinejs.",
     "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
     "isArchived": false,
@@ -713,42 +762,6 @@
     "version": "v4.5.8"
   },
   {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "isArchived": false,
-    "name": "pgdog-dynamic-config",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "pgdog"
-      },
-      {
-        "name": "postgresql"
-      },
-      {
-        "name": "sidecar"
-      }
-    ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
-  },
-  {
     "description": "Official repository for CSL 1.0 citation styles.",
     "homepageUrl": "http://citationstyles.org",
     "isArchived": false,
@@ -760,19 +773,6 @@
     "slug": "styles",
     "url": "https://github.com/gundestrup/styles",
     "version": "v0.0.2"
-  },
-  {
-    "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
-    "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
-    "isArchived": false,
-    "name": "rails_error_dashboard",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": null,
-    "slug": "rails_error_dashboard",
-    "url": "https://github.com/gundestrup/rails_error_dashboard",
-    "version": null
   },
   {
     "description": "jekyll-minify-flow — Jekyll plugin that minifies HTML, CSS, JS and SCSS output using the minify-html Rust crate and Lightning CSS. Fork of jekyll-minify-html-rs.",
