@@ -1,5 +1,18 @@
 [
   {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
     "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
     "isArchived": false,
@@ -38,6 +51,19 @@
     "version": "v0.2.2"
   },
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
     "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
     "isArchived": false,
@@ -48,19 +74,6 @@
     "repositoryTopics": null,
     "slug": "rails_error_dashboard",
     "url": "https://github.com/gundestrup/rails_error_dashboard",
-    "version": null
-  },
-  {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "knowledge-base-mcp-server",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
     "version": null
   },
   {
@@ -241,19 +254,6 @@
     "slug": "obsidian-research",
     "url": "https://github.com/gundestrup/obsidian-research",
     "version": "1.4.15"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
