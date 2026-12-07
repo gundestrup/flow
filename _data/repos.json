@@ -1,5 +1,78 @@
 [
   {
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "isArchived": false,
+    "name": "MediCalc",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "calculator"
+      },
+      {
+        "name": "medical"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
+    "homepageUrl": "https://github.com/gundestrup/obsidian-research",
+    "isArchived": false,
+    "name": "obsidian-research",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": [
+      {
+        "name": "arxiv"
+      },
+      {
+        "name": "obsidian-plugin"
+      },
+      {
+        "name": "pmc"
+      },
+      {
+        "name": "pubmed"
+      },
+      {
+        "name": "research"
+      },
+      {
+        "name": "web-of-science"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "citations"
+      },
+      {
+        "name": "doi"
+      },
+      {
+        "name": "obsidian"
+      }
+    ],
+    "slug": "obsidian-research",
+    "url": "https://github.com/gundestrup/obsidian-research",
+    "version": "1.4.15"
+  },
+  {
     "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
     "homepageUrl": "",
     "isArchived": false,
@@ -10,6 +83,54 @@
     "repositoryTopics": null,
     "slug": "knowledge-base-mcp-server",
     "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.4.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
     "version": null
   },
   {
@@ -49,19 +170,6 @@
     "slug": "jekyll-compress-flow",
     "url": "https://github.com/gundestrup/jekyll-compress-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
@@ -210,50 +318,6 @@
     "slug": "cred-align-flow",
     "url": "https://github.com/gundestrup/cred-align-flow",
     "version": "v0.2.3"
-  },
-  {
-    "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
-    "homepageUrl": "https://github.com/gundestrup/obsidian-research",
-    "isArchived": false,
-    "name": "obsidian-research",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": [
-      {
-        "name": "arxiv"
-      },
-      {
-        "name": "obsidian-plugin"
-      },
-      {
-        "name": "pmc"
-      },
-      {
-        "name": "pubmed"
-      },
-      {
-        "name": "research"
-      },
-      {
-        "name": "web-of-science"
-      },
-      {
-        "name": "typescript"
-      },
-      {
-        "name": "citations"
-      },
-      {
-        "name": "doi"
-      },
-      {
-        "name": "obsidian"
-      }
-    ],
-    "slug": "obsidian-research",
-    "url": "https://github.com/gundestrup/obsidian-research",
-    "version": "1.4.15"
   },
   {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
@@ -475,35 +539,6 @@
     "version": "v0.0.1-alpha"
   },
   {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
-    "isArchived": false,
-    "name": "MediCalc",
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "calculator"
-      },
-      {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
-  },
-  {
     "description": "Iconpack gem for Jekyll",
     "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
     "isArchived": false,
@@ -696,41 +731,6 @@
     "slug": "knowledge-ba46-flow",
     "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
     "version": "v0.6.0"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.3.2"
   },
   {
     "description": "J2XML",
