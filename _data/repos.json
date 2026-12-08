@@ -1,11 +1,169 @@
 [
   {
+    "description": "jekyll-minify-flow — Jekyll plugin that minifies HTML, CSS, JS and SCSS output using the minify-html Rust crate and Lightning CSS. Fork of jekyll-minify-html-rs.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "jekyll-minify-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "scss"
+      },
+      {
+        "name": "css-minifier"
+      },
+      {
+        "name": "gem"
+      },
+      {
+        "name": "html-minifier"
+      },
+      {
+        "name": "lightningcss"
+      },
+      {
+        "name": "minification"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "jekyll-minify-flow"
+      }
+    ],
+    "slug": "jekyll-minify-flow",
+    "url": "https://github.com/gundestrup/jekyll-minify-flow",
+    "version": "v1.2.1"
+  },
+  {
+    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "cred-align-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "credential-manager"
+      },
+      {
+        "name": "forgejo"
+      },
+      {
+        "name": "git"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "secret-management"
+      },
+      {
+        "name": "synchronization"
+      },
+      {
+        "name": "token"
+      },
+      {
+        "name": "ci-cd"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "drift-detection"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "secrets-management"
+      }
+    ],
+    "slug": "cred-align-flow",
+    "url": "https://github.com/gundestrup/cred-align-flow",
+    "version": "v0.2.3"
+  },
+  {
+    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "isArchived": false,
+    "name": "jekyll-fingerprint-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "cache-busting"
+      },
+      {
+        "name": "fingerprinting"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-fingerprint-flow",
+    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "version": "v0.1.2"
+  },
+  {
+    "description": "Iconpack gem for Jekyll",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
+    "isArchived": false,
+    "name": "jekyll-icon-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "icon-pack"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "icons"
+      }
+    ],
+    "slug": "jekyll-icon-flow",
+    "url": "https://github.com/gundestrup/jekyll-icon-flow",
+    "version": "v0.2.1"
+  },
+  {
     "description": "Medical calculator",
     "homepageUrl": "https://github.com/gundestrup/MediCalc",
     "isArchived": false,
     "name": "MediCalc",
     "primaryLanguage": {
-      "name": "HTML"
+      "name": "Ruby"
     },
     "repositoryTopics": [
       {
@@ -73,6 +231,19 @@
     "version": "1.4.15"
   },
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
     "homepageUrl": "",
     "isArchived": false,
@@ -119,19 +290,6 @@
     "slug": "jekyll-theme-flow",
     "url": "https://github.com/gundestrup/jekyll-theme-flow",
     "version": "v0.4.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
@@ -265,59 +423,6 @@
     "slug": "website-vitals-flow",
     "url": "https://github.com/gundestrup/website-vitals-flow",
     "version": "v0.2.1"
-  },
-  {
-    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "cred-align-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "credential-manager"
-      },
-      {
-        "name": "forgejo"
-      },
-      {
-        "name": "git"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "secret-management"
-      },
-      {
-        "name": "synchronization"
-      },
-      {
-        "name": "token"
-      },
-      {
-        "name": "ci-cd"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "devops"
-      },
-      {
-        "name": "drift-detection"
-      },
-      {
-        "name": "github-actions"
-      },
-      {
-        "name": "secrets-management"
-      }
-    ],
-    "slug": "cred-align-flow",
-    "url": "https://github.com/gundestrup/cred-align-flow",
-    "version": "v0.2.3"
   },
   {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
@@ -539,70 +644,6 @@
     "version": "v0.0.1-alpha"
   },
   {
-    "description": "Iconpack gem for Jekyll",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
-    "isArchived": false,
-    "name": "jekyll-icon-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "icon-pack"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "icons"
-      }
-    ],
-    "slug": "jekyll-icon-flow",
-    "url": "https://github.com/gundestrup/jekyll-icon-flow",
-    "version": "v0.2.1"
-  },
-  {
-    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "isArchived": false,
-    "name": "jekyll-fingerprint-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "cache-busting"
-      },
-      {
-        "name": "fingerprinting"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-fingerprint-flow",
-    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "version": "v0.1.2"
-  },
-  {
     "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
     "homepageUrl": "",
     "isArchived": false,
@@ -773,47 +814,6 @@
     "slug": "styles",
     "url": "https://github.com/gundestrup/styles",
     "version": "v0.0.2"
-  },
-  {
-    "description": "jekyll-minify-flow — Jekyll plugin that minifies HTML, CSS, JS and SCSS output using the minify-html Rust crate and Lightning CSS. Fork of jekyll-minify-html-rs.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "jekyll-minify-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "scss"
-      },
-      {
-        "name": "css-minifier"
-      },
-      {
-        "name": "gem"
-      },
-      {
-        "name": "html-minifier"
-      },
-      {
-        "name": "lightningcss"
-      },
-      {
-        "name": "minification"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "jekyll-minify-flow"
-      }
-    ],
-    "slug": "jekyll-minify-flow",
-    "url": "https://github.com/gundestrup/jekyll-minify-flow",
-    "version": "v1.2.1"
   },
   {
     "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
