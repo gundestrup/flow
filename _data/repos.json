@@ -1,5 +1,41 @@
 [
   {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
     "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
     "isArchived": false,
@@ -109,19 +145,6 @@
     "slug": "j2xml",
     "url": "https://github.com/gundestrup/j2xml",
     "version": "v4.5.8"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
@@ -628,29 +651,6 @@
     "slug": "jekyll-compress-flow",
     "url": "https://github.com/gundestrup/jekyll-compress-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "isArchived": false,
-    "name": "pgdog-dynamic-config",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "pgdog"
-      },
-      {
-        "name": "postgresql"
-      },
-      {
-        "name": "sidecar"
-      }
-    ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
   },
   {
     "description": "Jekyll static document generator",
