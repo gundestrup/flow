@@ -13,15 +13,71 @@
     "version": null
   },
   {
-    "description": "",
-    "homepageUrl": "",
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
     "isArchived": false,
-    "name": "solidcraft-DIN168-plugin",
-    "primaryLanguage": null,
-    "repositoryTopics": null,
-    "slug": "solidcraft-din168-plugin",
-    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
-    "version": null
+    "name": "MediCalc",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "calculator"
+      },
+      {
+        "name": "medical"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
+    "isArchived": false,
+    "name": "jekyll-imgflow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "image-processing"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "avif"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "responsive-images"
+      },
+      {
+        "name": "webp"
+      }
+    ],
+    "slug": "jekyll-imgflow",
+    "url": "https://github.com/gundestrup/jekyll-imgflow",
+    "version": "v1.0.0"
   },
   {
     "description": "Borg-Collective Flow software overview",
@@ -34,6 +90,17 @@
     "repositoryTopics": null,
     "slug": "flow",
     "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "solidcraft-DIN168-plugin",
+    "primaryLanguage": null,
+    "repositoryTopics": null,
+    "slug": "solidcraft-din168-plugin",
+    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
     "version": null
   },
   {
@@ -109,44 +176,6 @@
     "slug": "pgdog-dynamic-config",
     "url": "https://github.com/gundestrup/pgdog-dynamic-config",
     "version": "0.3.0"
-  },
-  {
-    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
-    "isArchived": false,
-    "name": "jekyll-imgflow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "image-processing"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "avif"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "responsive-images"
-      },
-      {
-        "name": "webp"
-      }
-    ],
-    "slug": "jekyll-imgflow",
-    "url": "https://github.com/gundestrup/jekyll-imgflow",
-    "version": "v0.4.6"
   },
   {
     "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
@@ -633,35 +662,6 @@
     "slug": "jekyll-imgflow-vscode",
     "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
     "version": "v0.2.7"
-  },
-  {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
-    "isArchived": false,
-    "name": "MediCalc",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "calculator"
-      },
-      {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
   },
   {
     "description": "Jekyll static document generator",
