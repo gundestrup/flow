@@ -1,5 +1,215 @@
 [
   {
+    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "website-vitals-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "chrome-devtools-protocol"
+      },
+      {
+        "name": "chromedp"
+      },
+      {
+        "name": "core-web-vitals"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "http3"
+      },
+      {
+        "name": "lighthouse"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "monitoring"
+      },
+      {
+        "name": "pagespeed-insights"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "web-performance"
+      }
+    ],
+    "slug": "website-vitals-flow",
+    "url": "https://github.com/gundestrup/website-vitals-flow",
+    "version": "v0.2.1"
+  },
+  {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.4.0"
+  },
+  {
+    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
+    "isArchived": false,
+    "name": "jekyll-client-search",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "elasticlunr"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "minisearch"
+      },
+      {
+        "name": "semantic-search"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "search"
+      }
+    ],
+    "slug": "jekyll-client-search",
+    "url": "https://github.com/gundestrup/jekyll-client-search",
+    "version": "v0.5.2"
+  },
+  {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "isArchived": false,
+    "name": "MediCalc",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "calculator"
+      },
+      {
+        "name": "medical"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
     "homepageUrl": "",
     "isArchived": false,
@@ -262,65 +472,6 @@
     "version": "v0.2.7"
   },
   {
-    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "website-vitals-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "chrome-devtools-protocol"
-      },
-      {
-        "name": "chromedp"
-      },
-      {
-        "name": "core-web-vitals"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "http3"
-      },
-      {
-        "name": "lighthouse"
-      },
-      {
-        "name": "mcp"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "monitoring"
-      },
-      {
-        "name": "pagespeed-insights"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "web-performance"
-      }
-    ],
-    "slug": "website-vitals-flow",
-    "url": "https://github.com/gundestrup/website-vitals-flow",
-    "version": "v0.2.1"
-  },
-  {
     "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
     "homepageUrl": "",
     "isArchived": false,
@@ -387,79 +538,6 @@
     "slug": "knowledge-ba46-flow",
     "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
     "version": "v0.6.0"
-  },
-  {
-    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
-    "isArchived": false,
-    "name": "jekyll-client-search",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "elasticlunr"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "minisearch"
-      },
-      {
-        "name": "semantic-search"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "search"
-      }
-    ],
-    "slug": "jekyll-client-search",
-    "url": "https://github.com/gundestrup/jekyll-client-search",
-    "version": "v0.5.2"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.4.0"
   },
   {
     "description": "Flexible, configurable pagination for Jekyll websites.",
@@ -555,61 +633,6 @@
     "version": "v0.2.2"
   },
   {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
-    "isArchived": false,
-    "name": "MediCalc",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "calculator"
-      },
-      {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "knowledge-base-mcp-server",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
-    "version": null
-  },
-  {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
     "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
     "isArchived": false,
@@ -659,29 +682,6 @@
     "slug": "rails_error_dashboard",
     "url": "https://github.com/gundestrup/rails_error_dashboard",
     "version": null
-  },
-  {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "isArchived": false,
-    "name": "pgdog-dynamic-config",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "pgdog"
-      },
-      {
-        "name": "postgresql"
-      },
-      {
-        "name": "sidecar"
-      }
-    ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
   },
   {
     "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
