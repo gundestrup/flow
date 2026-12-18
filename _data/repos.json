@@ -1,5 +1,161 @@
 [
   {
+    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
+    "isArchived": false,
+    "name": "jekyll-imgflow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "image-processing"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "avif"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "responsive-images"
+      },
+      {
+        "name": "webp"
+      }
+    ],
+    "slug": "jekyll-imgflow",
+    "url": "https://github.com/gundestrup/jekyll-imgflow",
+    "version": "v1.0.0"
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "solidcraft-DIN168-plugin",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "repositoryTopics": null,
+    "slug": "solidcraft-din168-plugin",
+    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
+    "version": "v0.3.1"
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "3d-model-flow",
+    "primaryLanguage": null,
+    "repositoryTopics": null,
+    "slug": "3d-model-flow",
+    "url": "https://github.com/gundestrup/3d-model-flow",
+    "version": null
+  },
+  {
+    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "Knowledge-BA46-Flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "cobra"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "human-in-the-loop"
+      },
+      {
+        "name": "knowledge-base"
+      },
+      {
+        "name": "knowledge-management"
+      },
+      {
+        "name": "local-llm"
+      },
+      {
+        "name": "markdown"
+      },
+      {
+        "name": "ollama"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "web-dashboard"
+      },
+      {
+        "name": "code-quality"
+      },
+      {
+        "name": "security"
+      }
+    ],
+    "slug": "knowledge-ba46-flow",
+    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
+    "version": "v0.7.0"
+  },
+  {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "J2XML",
     "homepageUrl": "http://www.eshiol.it/k3u",
     "isArchived": false,
@@ -94,44 +250,6 @@
     "slug": "jekyll-minify-flow",
     "url": "https://github.com/gundestrup/jekyll-minify-flow",
     "version": "v1.2.1"
-  },
-  {
-    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
-    "isArchived": false,
-    "name": "jekyll-imgflow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "image-processing"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "avif"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "responsive-images"
-      },
-      {
-        "name": "webp"
-      }
-    ],
-    "slug": "jekyll-imgflow",
-    "url": "https://github.com/gundestrup/jekyll-imgflow",
-    "version": "v1.0.0"
   },
   {
     "description": "Jekyll static document generator",
@@ -452,87 +570,6 @@
     "version": "v0.1.0"
   },
   {
-    "description": "",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "solidcraft-DIN168-plugin",
-    "primaryLanguage": {
-      "name": "Rust"
-    },
-    "repositoryTopics": null,
-    "slug": "solidcraft-din168-plugin",
-    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
-    "version": "v0.3.0"
-  },
-  {
-    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "Knowledge-BA46-Flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "cobra"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "human-in-the-loop"
-      },
-      {
-        "name": "knowledge-base"
-      },
-      {
-        "name": "knowledge-management"
-      },
-      {
-        "name": "local-llm"
-      },
-      {
-        "name": "markdown"
-      },
-      {
-        "name": "ollama"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "llm"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "web-dashboard"
-      },
-      {
-        "name": "code-quality"
-      },
-      {
-        "name": "security"
-      }
-    ],
-    "slug": "knowledge-ba46-flow",
-    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
-    "version": "v0.6.0"
-  },
-  {
     "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
     "homepageUrl": "",
     "isArchived": false,
@@ -727,19 +764,6 @@
     "version": "v0.5.2"
   },
   {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
     "description": "A dynamic sidecar for pgdog that updates the config and userfile",
     "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
     "isArchived": false,
@@ -761,19 +785,6 @@
     "slug": "pgdog-dynamic-config",
     "url": "https://github.com/gundestrup/pgdog-dynamic-config",
     "version": "0.3.0"
-  },
-  {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "knowledge-base-mcp-server",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
-    "version": null
   },
   {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
