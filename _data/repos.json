@@ -1,5 +1,54 @@
 [
   {
+    "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
+    "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
+    "isArchived": false,
+    "name": "rails_error_dashboard",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": null,
+    "slug": "rails_error_dashboard",
+    "url": "https://github.com/gundestrup/rails_error_dashboard",
+    "version": null
+  },
+  {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
     "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
     "isArchived": false,
@@ -140,19 +189,6 @@
     "repositoryTopics": null,
     "slug": "knowledge-base-mcp-server",
     "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
-    "version": null
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
     "version": null
   },
   {
@@ -762,42 +798,6 @@
     "slug": "logo-generator-flow",
     "url": "https://github.com/gundestrup/logo-generator-flow",
     "version": "v0.5.2"
-  },
-  {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "isArchived": false,
-    "name": "pgdog-dynamic-config",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "pgdog"
-      },
-      {
-        "name": "postgresql"
-      },
-      {
-        "name": "sidecar"
-      }
-    ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
-  },
-  {
-    "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
-    "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
-    "isArchived": false,
-    "name": "rails_error_dashboard",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": null,
-    "slug": "rails_error_dashboard",
-    "url": "https://github.com/gundestrup/rails_error_dashboard",
-    "version": null
   },
   {
     "description": "Safely migrate vendor-UI or docker-run containers into reviewed, per-container Docker Compose projects — without data loss",
