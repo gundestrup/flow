@@ -1,5 +1,56 @@
 [
   {
+    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
+    "isArchived": false,
+    "name": "jekyll-compress-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "brotli"
+      },
+      {
+        "name": "compression"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "zstd"
+      },
+      {
+        "name": "gzip"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "jekyll-compress-flow",
+    "url": "https://github.com/gundestrup/jekyll-compress-flow",
+    "version": "v0.2.2"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
     "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
     "isArchived": false,
@@ -34,19 +85,6 @@
     "slug": "pgdog-dynamic-config",
     "url": "https://github.com/gundestrup/pgdog-dynamic-config",
     "version": "0.3.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
@@ -484,44 +522,6 @@
     "slug": "jekyll-fingerprint-flow",
     "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
     "version": "v0.1.2"
-  },
-  {
-    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
-    "isArchived": false,
-    "name": "jekyll-compress-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "brotli"
-      },
-      {
-        "name": "compression"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "zstd"
-      },
-      {
-        "name": "gzip"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "jekyll-compress-flow",
-    "url": "https://github.com/gundestrup/jekyll-compress-flow",
-    "version": "v0.2.2"
   },
   {
     "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
