@@ -1,45 +1,152 @@
 [
   {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
+    "homepageUrl": "",
     "isArchived": false,
-    "name": "MediCalc",
+    "name": "cred-align-flow",
     "primaryLanguage": {
       "name": "Ruby"
     },
     "repositoryTopics": [
       {
-        "name": "agpl-3-0"
+        "name": "credential-manager"
       },
       {
-        "name": "calculator"
+        "name": "forgejo"
       },
       {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
+        "name": "git"
       },
       {
         "name": "ruby"
+      },
+      {
+        "name": "secret-management"
+      },
+      {
+        "name": "synchronization"
+      },
+      {
+        "name": "token"
+      },
+      {
+        "name": "ci-cd"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "drift-detection"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "secrets-management"
       }
     ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
+    "slug": "cred-align-flow",
+    "url": "https://github.com/gundestrup/cred-align-flow",
+    "version": "v0.2.3"
   },
   {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
+    "description": "Tools / scripts that are helpful",
+    "homepageUrl": "https://github.com/gundestrup/tools",
     "isArchived": false,
-    "name": "knowledge-base-mcp-server",
+    "name": "tools",
     "primaryLanguage": {
-      "name": "TypeScript"
+      "name": "HTML"
     },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "repositoryTopics": [
+      {
+        "name": "converter"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "mendeley"
+      },
+      {
+        "name": "scraper"
+      },
+      {
+        "name": "tools"
+      },
+      {
+        "name": "zotero"
+      }
+    ],
+    "slug": "tools",
+    "url": "https://github.com/gundestrup/tools",
     "version": null
+  },
+  {
+    "description": "Iconpack gem for Jekyll",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
+    "isArchived": false,
+    "name": "jekyll-icon-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "icon-pack"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "icons"
+      }
+    ],
+    "slug": "jekyll-icon-flow",
+    "url": "https://github.com/gundestrup/jekyll-icon-flow",
+    "version": "v0.2.1"
+  },
+  {
+    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "isArchived": false,
+    "name": "jekyll-fingerprint-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "cache-busting"
+      },
+      {
+        "name": "fingerprinting"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-fingerprint-flow",
+    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "version": "v0.1.2"
   },
   {
     "description": "Jekyll Themes using Bulma and Alpinejs.",
@@ -74,7 +181,7 @@
     ],
     "slug": "jekyll-theme-flow",
     "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.5.2"
+    "version": "v0.5.5"
   },
   {
     "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
@@ -90,17 +197,42 @@
     "version": null
   },
   {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
+    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
     "isArchived": false,
-    "name": "flow",
+    "name": "jekyll-client-search",
     "primaryLanguage": {
-      "name": "CSS"
+      "name": "Ruby"
     },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
+    "repositoryTopics": [
+      {
+        "name": "elasticlunr"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "minisearch"
+      },
+      {
+        "name": "semantic-search"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "search"
+      }
+    ],
+    "slug": "jekyll-client-search",
+    "url": "https://github.com/gundestrup/jekyll-client-search",
+    "version": "v0.5.3"
   },
   {
     "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
@@ -168,7 +300,62 @@
     ],
     "slug": "knowledge-ba46-flow",
     "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
-    "version": "v0.7.0"
+    "version": "v0.8.1"
+  },
+  {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
+    "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "obsidian-image-converter",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "obsidian-image-converter",
+    "url": "https://github.com/gundestrup/obsidian-image-converter",
+    "version": null
+  },
+  {
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "isArchived": false,
+    "name": "MediCalc",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "calculator"
+      },
+      {
+        "name": "medical"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
   },
   {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
@@ -207,6 +394,78 @@
     "slug": "jekyll-compress-flow",
     "url": "https://github.com/gundestrup/jekyll-compress-flow",
     "version": "v0.2.2"
+  },
+  {
+    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "website-vitals-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "chrome-devtools-protocol"
+      },
+      {
+        "name": "chromedp"
+      },
+      {
+        "name": "core-web-vitals"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "http3"
+      },
+      {
+        "name": "lighthouse"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "monitoring"
+      },
+      {
+        "name": "pagespeed-insights"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "web-performance"
+      }
+    ],
+    "slug": "website-vitals-flow",
+    "url": "https://github.com/gundestrup/website-vitals-flow",
+    "version": "v0.2.2"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
   },
   {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
@@ -432,252 +691,6 @@
     "version": "v0.7.9"
   },
   {
-    "description": "Tools / scripts that are helpful",
-    "homepageUrl": "https://github.com/gundestrup/tools",
-    "isArchived": false,
-    "name": "tools",
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "repositoryTopics": [
-      {
-        "name": "converter"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "mendeley"
-      },
-      {
-        "name": "scraper"
-      },
-      {
-        "name": "tools"
-      },
-      {
-        "name": "zotero"
-      }
-    ],
-    "slug": "tools",
-    "url": "https://github.com/gundestrup/tools",
-    "version": null
-  },
-  {
-    "description": "Iconpack gem for Jekyll",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
-    "isArchived": false,
-    "name": "jekyll-icon-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "icon-pack"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "icons"
-      }
-    ],
-    "slug": "jekyll-icon-flow",
-    "url": "https://github.com/gundestrup/jekyll-icon-flow",
-    "version": "v0.2.1"
-  },
-  {
-    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
-    "isArchived": false,
-    "name": "jekyll-client-search",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "elasticlunr"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "minisearch"
-      },
-      {
-        "name": "semantic-search"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "search"
-      }
-    ],
-    "slug": "jekyll-client-search",
-    "url": "https://github.com/gundestrup/jekyll-client-search",
-    "version": "v0.5.2"
-  },
-  {
-    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "isArchived": false,
-    "name": "jekyll-fingerprint-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "cache-busting"
-      },
-      {
-        "name": "fingerprinting"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-fingerprint-flow",
-    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "version": "v0.1.2"
-  },
-  {
-    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "cred-align-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "credential-manager"
-      },
-      {
-        "name": "forgejo"
-      },
-      {
-        "name": "git"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "secret-management"
-      },
-      {
-        "name": "synchronization"
-      },
-      {
-        "name": "token"
-      },
-      {
-        "name": "ci-cd"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "devops"
-      },
-      {
-        "name": "drift-detection"
-      },
-      {
-        "name": "github-actions"
-      },
-      {
-        "name": "secrets-management"
-      }
-    ],
-    "slug": "cred-align-flow",
-    "url": "https://github.com/gundestrup/cred-align-flow",
-    "version": "v0.2.3"
-  },
-  {
-    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "website-vitals-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "chrome-devtools-protocol"
-      },
-      {
-        "name": "chromedp"
-      },
-      {
-        "name": "core-web-vitals"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "http3"
-      },
-      {
-        "name": "lighthouse"
-      },
-      {
-        "name": "mcp"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "monitoring"
-      },
-      {
-        "name": "pagespeed-insights"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "web-performance"
-      }
-    ],
-    "slug": "website-vitals-flow",
-    "url": "https://github.com/gundestrup/website-vitals-flow",
-    "version": "v0.2.1"
-  },
-  {
     "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
     "homepageUrl": "https://github.com/gundestrup/obsidian-research",
     "isArchived": false,
@@ -877,19 +890,6 @@
     "slug": "styles",
     "url": "https://github.com/gundestrup/styles",
     "version": "v0.0.2"
-  },
-  {
-    "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "obsidian-image-converter",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "obsidian-image-converter",
-    "url": "https://github.com/gundestrup/obsidian-image-converter",
-    "version": null
   },
   {
     "description": "Single Sign-On for Your Self-Hosted Universe",
