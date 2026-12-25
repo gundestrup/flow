@@ -1,5 +1,120 @@
 [
   {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.9.0"
+  },
+  {
+    "description": "Jekyll static document generator",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
+    "isArchived": false,
+    "name": "jekyll-documents",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "document-handling-system"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-documents",
+    "url": "https://github.com/gundestrup/jekyll-documents",
+    "version": "v0.9.0"
+  },
+  {
+    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+    "homepageUrl": "https://solidcraft.io",
+    "isArchived": false,
+    "name": "solidcraft",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "repositoryTopics": null,
+    "slug": "solidcraft",
+    "url": "https://github.com/gundestrup/solidcraft",
+    "version": null
+  },
+  {
+    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
+    "isArchived": false,
+    "name": "jekyll-imgflow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "image-processing"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "avif"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "responsive-images"
+      },
+      {
+        "name": "webp"
+      }
+    ],
+    "slug": "jekyll-imgflow",
+    "url": "https://github.com/gundestrup/jekyll-imgflow",
+    "version": "v1.2.1"
+  },
+  {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
     "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
     "isArchived": false,
@@ -35,84 +150,7 @@
     ],
     "slug": "jekyll-client-search",
     "url": "https://github.com/gundestrup/jekyll-client-search",
-    "version": "v0.6.0"
-  },
-  {
-    "description": "Jekyll static document generator",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
-    "isArchived": false,
-    "name": "jekyll-documents",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "document-handling-system"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-documents",
-    "url": "https://github.com/gundestrup/jekyll-documents",
-    "version": "v0.7.9"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.7.0"
-  },
-  {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "knowledge-base-mcp-server",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
-    "version": null
+    "version": "v0.8.0"
   },
   {
     "description": "",
@@ -125,6 +163,45 @@
     "repositoryTopics": null,
     "slug": "fsrs_ruby",
     "url": "https://github.com/gundestrup/fsrs_ruby",
+    "version": null
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "jekyll-i18n-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": null,
+    "slug": "jekyll-i18n-flow",
+    "url": "https://github.com/gundestrup/jekyll-i18n-flow",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
     "version": null
   },
   {
@@ -213,55 +290,6 @@
     "slug": "jekyll-imgflow-vscode",
     "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
     "version": "v0.2.7"
-  },
-  {
-    "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow",
-    "isArchived": false,
-    "name": "jekyll-imgflow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "image-processing"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "avif"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "responsive-images"
-      },
-      {
-        "name": "webp"
-      }
-    ],
-    "slug": "jekyll-imgflow",
-    "url": "https://github.com/gundestrup/jekyll-imgflow",
-    "version": "v1.1.0"
-  },
-  {
-    "description": "",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "jekyll-i18n-flow",
-    "primaryLanguage": null,
-    "repositoryTopics": null,
-    "slug": "jekyll-i18n-flow",
-    "url": "https://github.com/gundestrup/jekyll-i18n-flow",
-    "version": null
   },
   {
     "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
@@ -490,19 +518,6 @@
     "version": "v0.3.1"
   },
   {
-    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-    "homepageUrl": "https://solidcraft.io",
-    "isArchived": false,
-    "name": "solidcraft",
-    "primaryLanguage": {
-      "name": "Rust"
-    },
-    "repositoryTopics": null,
-    "slug": "solidcraft",
-    "url": "https://github.com/gundestrup/solidcraft",
-    "version": null
-  },
-  {
     "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
     "homepageUrl": "",
     "isArchived": false,
@@ -560,19 +575,6 @@
     "slug": "website-vitals-flow",
     "url": "https://github.com/gundestrup/website-vitals-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
