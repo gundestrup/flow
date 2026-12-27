@@ -26,6 +26,11 @@
     - j2xml
     
 
+- name: Web Applications
+  description: Complete web applications to host yourself
+  repos:
+    - enterprise
+
 - name: Medical/Research
   description: Assorted tools for research and calculations
   repos:
