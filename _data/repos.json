@@ -1,5 +1,153 @@
 [
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "enterprise",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "recipe-app"
+      },
+      {
+        "name": "recipes"
+      },
+      {
+        "name": "ruby-on-rails"
+      },
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "full-text-search"
+      },
+      {
+        "name": "hotwire"
+      },
+      {
+        "name": "i18n"
+      },
+      {
+        "name": "kamal"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "stimulus"
+      },
+      {
+        "name": "turbo"
+      }
+    ],
+    "slug": "enterprise",
+    "url": "https://github.com/gundestrup/enterprise",
+    "version": "v1.0.0"
+  },
+  {
+    "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "logo-generator-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "avif"
+      },
+      {
+        "name": "batch-processing"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "image-generation"
+      },
+      {
+        "name": "jpeg"
+      },
+      {
+        "name": "logo"
+      },
+      {
+        "name": "logo-generator"
+      },
+      {
+        "name": "png"
+      },
+      {
+        "name": "resvg"
+      },
+      {
+        "name": "svg"
+      },
+      {
+        "name": "svg-template"
+      },
+      {
+        "name": "webp"
+      },
+      {
+        "name": "wysiwyg-editor"
+      }
+    ],
+    "slug": "logo-generator-flow",
+    "url": "https://github.com/gundestrup/logo-generator-flow",
+    "version": "v0.6.0"
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "DiscSelector-flow",
+    "primaryLanguage": null,
+    "repositoryTopics": null,
+    "slug": "discselector-flow",
+    "url": "https://github.com/gundestrup/DiscSelector-flow",
+    "version": null
+  },
+  {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
     "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
     "isArchived": false,
@@ -129,19 +277,6 @@
     "slug": "jekyll-theme-flow",
     "url": "https://github.com/gundestrup/jekyll-theme-flow",
     "version": "v0.11.1"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
@@ -780,68 +915,6 @@
     "version": "v0.2.2"
   },
   {
-    "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "logo-generator-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "avif"
-      },
-      {
-        "name": "batch-processing"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "image-generation"
-      },
-      {
-        "name": "jpeg"
-      },
-      {
-        "name": "logo"
-      },
-      {
-        "name": "logo-generator"
-      },
-      {
-        "name": "png"
-      },
-      {
-        "name": "resvg"
-      },
-      {
-        "name": "svg"
-      },
-      {
-        "name": "svg-template"
-      },
-      {
-        "name": "webp"
-      },
-      {
-        "name": "wysiwyg-editor"
-      }
-    ],
-    "slug": "logo-generator-flow",
-    "url": "https://github.com/gundestrup/logo-generator-flow",
-    "version": "v0.5.2"
-  },
-  {
     "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
     "homepageUrl": "",
     "isArchived": false,
@@ -987,32 +1060,6 @@
     "slug": "sundhedsplatformen",
     "url": "https://github.com/gundestrup/Sundhedsplatformen",
     "version": null
-  },
-  {
-    "description": "Homemade intranet — shared bookmarks via RSS/XML, recipes, shopping lists, movie database",
-    "homepageUrl": "https://github.com/gundestrup/enterprise",
-    "isArchived": false,
-    "name": "enterprise",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "recipe-app"
-      },
-      {
-        "name": "recipe-website"
-      },
-      {
-        "name": "recipes"
-      },
-      {
-        "name": "ruby-on-rails"
-      }
-    ],
-    "slug": "enterprise",
-    "url": "https://github.com/gundestrup/enterprise",
-    "version": "rails2"
   },
   {
     "description": "acts_as_authenticated Ruby on Rails authentication system",
