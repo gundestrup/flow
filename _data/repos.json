@@ -1,5 +1,149 @@
 [
   {
+    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
+    "isArchived": false,
+    "name": "jekyll-compress-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "brotli"
+      },
+      {
+        "name": "compression"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "zstd"
+      },
+      {
+        "name": "gzip"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "jekyll-compress-flow",
+    "url": "https://github.com/gundestrup/jekyll-compress-flow",
+    "version": "v0.2.2"
+  },
+  {
+    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+    "homepageUrl": "https://solidcraft.io",
+    "isArchived": false,
+    "name": "solidcraft",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "repositoryTopics": null,
+    "slug": "solidcraft",
+    "url": "https://github.com/gundestrup/solidcraft",
+    "version": null
+  },
+  {
+    "description": "Tools / scripts that are helpful",
+    "homepageUrl": "https://github.com/gundestrup/tools",
+    "isArchived": false,
+    "name": "tools",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "repositoryTopics": [
+      {
+        "name": "converter"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "mendeley"
+      },
+      {
+        "name": "scraper"
+      },
+      {
+        "name": "tools"
+      },
+      {
+        "name": "zotero"
+      }
+    ],
+    "slug": "tools",
+    "url": "https://github.com/gundestrup/tools",
+    "version": null
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "awtrix-blocks-flow",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "repositoryTopics": null,
+    "slug": "awtrix-blocks-flow",
+    "url": "https://github.com/gundestrup/awtrix-blocks-flow",
+    "version": null
+  },
+  {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.11.1"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
     "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
     "isArchived": false,
@@ -49,41 +193,6 @@
     "slug": "jekyll-imgflow",
     "url": "https://github.com/gundestrup/jekyll-imgflow",
     "version": "v1.4.0"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.11.0"
   },
   {
     "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
@@ -204,44 +313,6 @@
     "slug": "cred-align-flow",
     "url": "https://github.com/gundestrup/cred-align-flow",
     "version": "v0.2.3"
-  },
-  {
-    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
-    "isArchived": false,
-    "name": "jekyll-compress-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "brotli"
-      },
-      {
-        "name": "compression"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "zstd"
-      },
-      {
-        "name": "gzip"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "jekyll-compress-flow",
-    "url": "https://github.com/gundestrup/jekyll-compress-flow",
-    "version": "v0.2.2"
   },
   {
     "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
@@ -385,32 +456,6 @@
     "repositoryTopics": null,
     "slug": "synology-docker",
     "url": "https://github.com/gundestrup/synology-docker",
-    "version": null
-  },
-  {
-    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-    "homepageUrl": "https://solidcraft.io",
-    "isArchived": false,
-    "name": "solidcraft",
-    "primaryLanguage": {
-      "name": "Rust"
-    },
-    "repositoryTopics": null,
-    "slug": "solidcraft",
-    "url": "https://github.com/gundestrup/solidcraft",
-    "version": null
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
     "version": null
   },
   {
@@ -632,38 +677,6 @@
     "slug": "j2xml",
     "url": "https://github.com/gundestrup/j2xml",
     "version": "v4.5.8"
-  },
-  {
-    "description": "Tools / scripts that are helpful",
-    "homepageUrl": "https://github.com/gundestrup/tools",
-    "isArchived": false,
-    "name": "tools",
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "repositoryTopics": [
-      {
-        "name": "converter"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "mendeley"
-      },
-      {
-        "name": "scraper"
-      },
-      {
-        "name": "tools"
-      },
-      {
-        "name": "zotero"
-      }
-    ],
-    "slug": "tools",
-    "url": "https://github.com/gundestrup/tools",
-    "version": null
   },
   {
     "description": "Medical calculator",
