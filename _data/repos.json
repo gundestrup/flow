@@ -1,5 +1,18 @@
 [
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
     "homepageUrl": "",
     "isArchived": false,
@@ -60,19 +73,6 @@
     "slug": "enterprise",
     "url": "https://github.com/gundestrup/enterprise",
     "version": "v1.1.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "Medical calculator",
