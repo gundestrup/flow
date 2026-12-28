@@ -1,47 +1,5 @@
 [
   {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
-    "isArchived": false,
-    "name": "MediCalc",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "calculator"
-      },
-      {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
-  },
-  {
-    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "knowledge-base-mcp-server",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": null,
-    "slug": "knowledge-base-mcp-server",
-    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
-    "version": null
-  },
-  {
     "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
     "homepageUrl": "",
     "isArchived": false,
@@ -101,20 +59,7 @@
     ],
     "slug": "enterprise",
     "url": "https://github.com/gundestrup/enterprise",
-    "version": "v1.0.0"
-  },
-  {
-    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-    "homepageUrl": "https://solidcraft.io",
-    "isArchived": false,
-    "name": "solidcraft",
-    "primaryLanguage": {
-      "name": "Rust"
-    },
-    "repositoryTopics": null,
-    "slug": "solidcraft",
-    "url": "https://github.com/gundestrup/solidcraft",
-    "version": null
+    "version": "v1.1.0"
   },
   {
     "description": "Borg-Collective Flow software overview",
@@ -127,6 +72,61 @@
     "repositoryTopics": null,
     "slug": "flow",
     "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "isArchived": false,
+    "name": "MediCalc",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "calculator"
+      },
+      {
+        "name": "medical"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "knowledge-base-mcp-server",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": null,
+    "slug": "knowledge-base-mcp-server",
+    "url": "https://github.com/gundestrup/knowledge-base-mcp-server",
+    "version": null
+  },
+  {
+    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+    "homepageUrl": "https://solidcraft.io",
+    "isArchived": false,
+    "name": "solidcraft",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "repositoryTopics": null,
+    "slug": "solidcraft",
+    "url": "https://github.com/gundestrup/solidcraft",
     "version": null
   },
   {
