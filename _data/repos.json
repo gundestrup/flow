@@ -1,56 +1,148 @@
 [
   {
-    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
-    "homepageUrl": "",
+    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
+    "homepageUrl": "https://github.com/gundestrup/recall",
     "isArchived": false,
-    "name": "DiscSelector-flow",
+    "name": "recall",
     "primaryLanguage": {
-      "name": "Go"
+      "name": "Ruby"
     },
     "repositoryTopics": [
       {
-        "name": "agpl-3-0"
+        "name": "flashcards"
       },
       {
-        "name": "alpinejs"
+        "name": "learning"
       },
       {
-        "name": "bluray"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "dvd"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "media-catalog"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "disc-collection"
-      },
-      {
-        "name": "discgear"
+        "name": "rails"
       }
     ],
-    "slug": "discselector-flow",
-    "url": "https://github.com/gundestrup/DiscSelector-flow",
-    "version": "v0.1.1"
+    "slug": "recall",
+    "url": "https://github.com/gundestrup/recall",
+    "version": null
+  },
+  {
+    "description": "Build screens for an AWTRIX NG pixel clock in the browser: Scratch-style blocks or a WYSIWYG editor that write the Berry script, with the clock's emulator in Docker.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "awtrix-blocks-flow",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "repositoryTopics": [
+      {
+        "name": "awtrix"
+      },
+      {
+        "name": "awtrix-ng"
+      },
+      {
+        "name": "berry"
+      },
+      {
+        "name": "block-programming"
+      },
+      {
+        "name": "blockly"
+      },
+      {
+        "name": "docker"
+      },
+      {
+        "name": "emulator"
+      },
+      {
+        "name": "javascript"
+      },
+      {
+        "name": "pixel-clock"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "smart-home"
+      },
+      {
+        "name": "tc001"
+      },
+      {
+        "name": "ulanzi"
+      },
+      {
+        "name": "wysiwyg-editor"
+      }
+    ],
+    "slug": "awtrix-blocks-flow",
+    "url": "https://github.com/gundestrup/awtrix-blocks-flow",
+    "version": "v0.1.0"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "cred-align-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "credential-manager"
+      },
+      {
+        "name": "forgejo"
+      },
+      {
+        "name": "git"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "secret-management"
+      },
+      {
+        "name": "synchronization"
+      },
+      {
+        "name": "token"
+      },
+      {
+        "name": "ci-cd"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "drift-detection"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "secrets-management"
+      }
+    ],
+    "slug": "cred-align-flow",
+    "url": "https://github.com/gundestrup/cred-align-flow",
+    "version": "v0.2.3"
   },
   {
     "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
@@ -112,30 +204,7 @@
     ],
     "slug": "enterprise",
     "url": "https://github.com/gundestrup/enterprise",
-    "version": "v1.3.1"
-  },
-  {
-    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
-    "homepageUrl": "https://github.com/gundestrup/recall",
-    "isArchived": false,
-    "name": "recall",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "flashcards"
-      },
-      {
-        "name": "learning"
-      },
-      {
-        "name": "rails"
-      }
-    ],
-    "slug": "recall",
-    "url": "https://github.com/gundestrup/recall",
-    "version": null
+    "version": "v1.4.0"
   },
   {
     "description": "Iconpack gem for Jekyll",
@@ -168,6 +237,169 @@
     "slug": "jekyll-icon-flow",
     "url": "https://github.com/gundestrup/jekyll-icon-flow",
     "version": "v0.2.1"
+  },
+  {
+    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "DiscSelector-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bluray"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "dvd"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "media-catalog"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "disc-collection"
+      },
+      {
+        "name": "discgear"
+      }
+    ],
+    "slug": "discselector-flow",
+    "url": "https://github.com/gundestrup/DiscSelector-flow",
+    "version": "v0.1.1"
+  },
+  {
+    "description": "",
+    "homepageUrl": "https://aid.borg-collective.eu",
+    "isArchived": false,
+    "name": "AID",
+    "primaryLanguage": null,
+    "repositoryTopics": null,
+    "slug": "aid",
+    "url": "https://github.com/gundestrup/AID",
+    "version": null
+  },
+  {
+    "description": "VS Code companion for Jekyll— Liquid tag autocompletion for imgflow, documents and icon tags",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow-vscode",
+    "isArchived": false,
+    "name": "jekyll-imgflow-vscode",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "vscode-extension"
+      },
+      {
+        "name": "liquid"
+      }
+    ],
+    "slug": "jekyll-imgflow-vscode",
+    "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
+    "version": "v0.2.7"
+  },
+  {
+    "description": "jekyll-minify-flow — Jekyll plugin that minifies HTML, CSS, JS and SCSS output using the minify-html Rust crate and Lightning CSS. Fork of jekyll-minify-html-rs.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "jekyll-minify-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "scss"
+      },
+      {
+        "name": "css-minifier"
+      },
+      {
+        "name": "gem"
+      },
+      {
+        "name": "html-minifier"
+      },
+      {
+        "name": "lightningcss"
+      },
+      {
+        "name": "minification"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "jekyll-minify-flow"
+      }
+    ],
+    "slug": "jekyll-minify-flow",
+    "url": "https://github.com/gundestrup/jekyll-minify-flow",
+    "version": "v1.2.1"
+  },
+  {
+    "description": "J2XML",
+    "homepageUrl": "http://www.eshiol.it/k3u",
+    "isArchived": false,
+    "name": "j2xml",
+    "primaryLanguage": {
+      "name": "PHP"
+    },
+    "repositoryTopics": [
+      {
+        "name": "export"
+      },
+      {
+        "name": "import"
+      },
+      {
+        "name": "joomla-plugin"
+      },
+      {
+        "name": "php"
+      },
+      {
+        "name": "xml"
+      }
+    ],
+    "slug": "j2xml",
+    "url": "https://github.com/gundestrup/j2xml",
+    "version": "v4.5.8"
   },
   {
     "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
@@ -234,59 +466,6 @@
     "version": null
   },
   {
-    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "cred-align-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "credential-manager"
-      },
-      {
-        "name": "forgejo"
-      },
-      {
-        "name": "git"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "secret-management"
-      },
-      {
-        "name": "synchronization"
-      },
-      {
-        "name": "token"
-      },
-      {
-        "name": "ci-cd"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "devops"
-      },
-      {
-        "name": "drift-detection"
-      },
-      {
-        "name": "github-actions"
-      },
-      {
-        "name": "secrets-management"
-      }
-    ],
-    "slug": "cred-align-flow",
-    "url": "https://github.com/gundestrup/cred-align-flow",
-    "version": "v0.2.3"
-  },
-  {
     "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
     "homepageUrl": "",
     "isArchived": false,
@@ -327,19 +506,6 @@
     "slug": "medicalc",
     "url": "https://github.com/gundestrup/MediCalc",
     "version": "v0.1.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
   },
   {
     "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
@@ -453,19 +619,6 @@
     "slug": "jekyll-compress-flow",
     "url": "https://github.com/gundestrup/jekyll-compress-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "awtrix-blocks-flow",
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "repositoryTopics": null,
-    "slug": "awtrix-blocks-flow",
-    "url": "https://github.com/gundestrup/awtrix-blocks-flow",
-    "version": null
   },
   {
     "description": "Jekyll Themes using Bulma and Alpinejs.",
@@ -621,47 +774,6 @@
     "version": "v0.11.0"
   },
   {
-    "description": "jekyll-minify-flow — Jekyll plugin that minifies HTML, CSS, JS and SCSS output using the minify-html Rust crate and Lightning CSS. Fork of jekyll-minify-html-rs.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "jekyll-minify-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "scss"
-      },
-      {
-        "name": "css-minifier"
-      },
-      {
-        "name": "gem"
-      },
-      {
-        "name": "html-minifier"
-      },
-      {
-        "name": "lightningcss"
-      },
-      {
-        "name": "minification"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "jekyll-minify-flow"
-      }
-    ],
-    "slug": "jekyll-minify-flow",
-    "url": "https://github.com/gundestrup/jekyll-minify-flow",
-    "version": "v1.2.1"
-  },
-  {
     "description": "Flexible, configurable pagination for Jekyll websites.",
     "homepageUrl": "",
     "isArchived": false,
@@ -725,35 +837,6 @@
     "slug": "jekyll-i18n-flow",
     "url": "https://github.com/gundestrup/jekyll-i18n-flow",
     "version": "v0.1.0"
-  },
-  {
-    "description": "VS Code companion for Jekyll— Liquid tag autocompletion for imgflow, documents and icon tags",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow-vscode",
-    "isArchived": false,
-    "name": "jekyll-imgflow-vscode",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "typescript"
-      },
-      {
-        "name": "vscode-extension"
-      },
-      {
-        "name": "liquid"
-      }
-    ],
-    "slug": "jekyll-imgflow-vscode",
-    "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
-    "version": "v0.2.7"
   },
   {
     "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
@@ -877,35 +960,6 @@
     "slug": "styles",
     "url": "https://github.com/gundestrup/styles",
     "version": "v0.0.3"
-  },
-  {
-    "description": "J2XML",
-    "homepageUrl": "http://www.eshiol.it/k3u",
-    "isArchived": false,
-    "name": "j2xml",
-    "primaryLanguage": {
-      "name": "PHP"
-    },
-    "repositoryTopics": [
-      {
-        "name": "export"
-      },
-      {
-        "name": "import"
-      },
-      {
-        "name": "joomla-plugin"
-      },
-      {
-        "name": "php"
-      },
-      {
-        "name": "xml"
-      }
-    ],
-    "slug": "j2xml",
-    "url": "https://github.com/gundestrup/j2xml",
-    "version": "v4.5.8"
   },
   {
     "description": "",
