@@ -1,28 +1,5 @@
 [
   {
-    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
-    "homepageUrl": "https://github.com/gundestrup/recall",
-    "isArchived": false,
-    "name": "recall",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "flashcards"
-      },
-      {
-        "name": "learning"
-      },
-      {
-        "name": "rails"
-      }
-    ],
-    "slug": "recall",
-    "url": "https://github.com/gundestrup/recall",
-    "version": null
-  },
-  {
     "description": "Build screens for an AWTRIX NG pixel clock in the browser: Scratch-style blocks or a WYSIWYG editor that write the Berry script, with the clock's emulator in Docker.",
     "homepageUrl": "",
     "isArchived": false,
@@ -76,20 +53,118 @@
     ],
     "slug": "awtrix-blocks-flow",
     "url": "https://github.com/gundestrup/awtrix-blocks-flow",
-    "version": "v0.1.0"
+    "version": "v0.2.0"
   },
   {
-    "description": "Borg-Collective Flow software overview",
+    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
     "homepageUrl": "",
     "isArchived": false,
-    "name": "flow",
+    "name": "DiscSelector-flow",
     "primaryLanguage": {
-      "name": "CSS"
+      "name": "Go"
     },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bluray"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "dvd"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "media-catalog"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "disc-collection"
+      },
+      {
+        "name": "discgear"
+      }
+    ],
+    "slug": "discselector-flow",
+    "url": "https://github.com/gundestrup/DiscSelector-flow",
+    "version": "v0.1.1"
+  },
+  {
+    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
+    "homepageUrl": "https://github.com/gundestrup/recall",
+    "isArchived": false,
+    "name": "recall",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "flashcards"
+      },
+      {
+        "name": "learning"
+      },
+      {
+        "name": "rails"
+      }
+    ],
+    "slug": "recall",
+    "url": "https://github.com/gundestrup/recall",
+    "version": "v1.0.0"
+  },
+  {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.11.1"
   },
   {
     "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
@@ -207,6 +282,19 @@
     "version": "v1.4.0"
   },
   {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
     "description": "Iconpack gem for Jekyll",
     "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
     "isArchived": false,
@@ -237,59 +325,6 @@
     "slug": "jekyll-icon-flow",
     "url": "https://github.com/gundestrup/jekyll-icon-flow",
     "version": "v0.2.1"
-  },
-  {
-    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "DiscSelector-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bluray"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "dvd"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "media-catalog"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "disc-collection"
-      },
-      {
-        "name": "discgear"
-      }
-    ],
-    "slug": "discselector-flow",
-    "url": "https://github.com/gundestrup/DiscSelector-flow",
-    "version": "v0.1.1"
   },
   {
     "description": "",
@@ -619,41 +654,6 @@
     "slug": "jekyll-compress-flow",
     "url": "https://github.com/gundestrup/jekyll-compress-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.11.1"
   },
   {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
