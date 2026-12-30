@@ -1,5 +1,294 @@
 [
   {
+    "description": "Flexible, configurable pagination for Jekyll websites.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "jekyll-paginate-v3",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "pagination"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      }
+    ],
+    "slug": "jekyll-paginate-v3",
+    "url": "https://github.com/gundestrup/jekyll-paginate-v3",
+    "version": "v0.4.0"
+  },
+  {
+    "description": "Iconpack gem for Jekyll",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
+    "isArchived": false,
+    "name": "jekyll-icon-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "icon-pack"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "icons"
+      }
+    ],
+    "slug": "jekyll-icon-flow",
+    "url": "https://github.com/gundestrup/jekyll-icon-flow",
+    "version": "v0.2.1"
+  },
+  {
+    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
+    "isArchived": false,
+    "name": "jekyll-client-search",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "elasticlunr"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "minisearch"
+      },
+      {
+        "name": "semantic-search"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "search"
+      }
+    ],
+    "slug": "jekyll-client-search",
+    "url": "https://github.com/gundestrup/jekyll-client-search",
+    "version": "v0.10.1"
+  },
+  {
+    "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "logo-generator-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "avif"
+      },
+      {
+        "name": "batch-processing"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "image-generation"
+      },
+      {
+        "name": "jpeg"
+      },
+      {
+        "name": "logo"
+      },
+      {
+        "name": "logo-generator"
+      },
+      {
+        "name": "png"
+      },
+      {
+        "name": "resvg"
+      },
+      {
+        "name": "svg"
+      },
+      {
+        "name": "svg-template"
+      },
+      {
+        "name": "webp"
+      },
+      {
+        "name": "wysiwyg-editor"
+      }
+    ],
+    "slug": "logo-generator-flow",
+    "url": "https://github.com/gundestrup/logo-generator-flow",
+    "version": "v0.6.1"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "website-vitals-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "chrome-devtools-protocol"
+      },
+      {
+        "name": "chromedp"
+      },
+      {
+        "name": "core-web-vitals"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "http3"
+      },
+      {
+        "name": "lighthouse"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "monitoring"
+      },
+      {
+        "name": "pagespeed-insights"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "web-performance"
+      }
+    ],
+    "slug": "website-vitals-flow",
+    "url": "https://github.com/gundestrup/website-vitals-flow",
+    "version": "v0.2.2"
+  },
+  {
+    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
+    "homepageUrl": "https://github.com/gundestrup/recall",
+    "isArchived": false,
+    "name": "recall",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "flashcards"
+      },
+      {
+        "name": "learning"
+      },
+      {
+        "name": "rails"
+      }
+    ],
+    "slug": "recall",
+    "url": "https://github.com/gundestrup/recall",
+    "version": "v1.0.1"
+  },
+  {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "solidcraft-DIN168-plugin",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "repositoryTopics": null,
+    "slug": "solidcraft-din168-plugin",
+    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
+    "version": "v0.3.1"
+  },
+  {
     "description": "Build screens for an AWTRIX NG pixel clock in the browser: Scratch-style blocks or a WYSIWYG editor that write the Berry script, with the clock's emulator in Docker.",
     "homepageUrl": "",
     "isArchived": false,
@@ -106,30 +395,7 @@
     ],
     "slug": "discselector-flow",
     "url": "https://github.com/gundestrup/DiscSelector-flow",
-    "version": "v0.1.1"
-  },
-  {
-    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
-    "homepageUrl": "https://github.com/gundestrup/recall",
-    "isArchived": false,
-    "name": "recall",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "flashcards"
-      },
-      {
-        "name": "learning"
-      },
-      {
-        "name": "rails"
-      }
-    ],
-    "slug": "recall",
-    "url": "https://github.com/gundestrup/recall",
-    "version": "v1.0.0"
+    "version": "v0.1.2"
   },
   {
     "description": "Jekyll Themes using Bulma and Alpinejs.",
@@ -280,51 +546,6 @@
     "slug": "enterprise",
     "url": "https://github.com/gundestrup/enterprise",
     "version": "v1.4.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
-    "description": "Iconpack gem for Jekyll",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
-    "isArchived": false,
-    "name": "jekyll-icon-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "icon-pack"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "icons"
-      }
-    ],
-    "slug": "jekyll-icon-flow",
-    "url": "https://github.com/gundestrup/jekyll-icon-flow",
-    "version": "v0.2.1"
   },
   {
     "description": "",
@@ -556,68 +777,6 @@
     "version": null
   },
   {
-    "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "logo-generator-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "avif"
-      },
-      {
-        "name": "batch-processing"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "image-generation"
-      },
-      {
-        "name": "jpeg"
-      },
-      {
-        "name": "logo"
-      },
-      {
-        "name": "logo-generator"
-      },
-      {
-        "name": "png"
-      },
-      {
-        "name": "resvg"
-      },
-      {
-        "name": "svg"
-      },
-      {
-        "name": "svg-template"
-      },
-      {
-        "name": "webp"
-      },
-      {
-        "name": "wysiwyg-editor"
-      }
-    ],
-    "slug": "logo-generator-flow",
-    "url": "https://github.com/gundestrup/logo-generator-flow",
-    "version": "v0.6.0"
-  },
-  {
     "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
     "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
     "isArchived": false,
@@ -707,44 +866,6 @@
     "version": "v1.4.0"
   },
   {
-    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
-    "isArchived": false,
-    "name": "jekyll-client-search",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "elasticlunr"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "minisearch"
-      },
-      {
-        "name": "semantic-search"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "search"
-      }
-    ],
-    "slug": "jekyll-client-search",
-    "url": "https://github.com/gundestrup/jekyll-client-search",
-    "version": "v0.10.0"
-  },
-  {
     "description": "Jekyll static document generator",
     "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
     "isArchived": false,
@@ -772,32 +893,6 @@
     "slug": "jekyll-documents",
     "url": "https://github.com/gundestrup/jekyll-documents",
     "version": "v0.11.0"
-  },
-  {
-    "description": "Flexible, configurable pagination for Jekyll websites.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "jekyll-paginate-v3",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "pagination"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      }
-    ],
-    "slug": "jekyll-paginate-v3",
-    "url": "https://github.com/gundestrup/jekyll-paginate-v3",
-    "version": "v0.2.2.alpha"
   },
   {
     "description": "Update Synology's Docker version to the latest Docker",
@@ -962,78 +1057,6 @@
     "version": "v0.0.3"
   },
   {
-    "description": "",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "solidcraft-DIN168-plugin",
-    "primaryLanguage": {
-      "name": "Rust"
-    },
-    "repositoryTopics": null,
-    "slug": "solidcraft-din168-plugin",
-    "url": "https://github.com/gundestrup/solidcraft-DIN168-plugin",
-    "version": "v0.3.1"
-  },
-  {
-    "description": "Self-contained web performance monitor — real-Chrome Core Web Vitals + HTTP checks (h2/h3, compression, caching), dashboard + scheduler, IDE-callable MCP. Single Go binary, SQLite.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "website-vitals-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "chrome-devtools-protocol"
-      },
-      {
-        "name": "chromedp"
-      },
-      {
-        "name": "core-web-vitals"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "http3"
-      },
-      {
-        "name": "lighthouse"
-      },
-      {
-        "name": "mcp"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "monitoring"
-      },
-      {
-        "name": "pagespeed-insights"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "web-performance"
-      }
-    ],
-    "slug": "website-vitals-flow",
-    "url": "https://github.com/gundestrup/website-vitals-flow",
-    "version": "v0.2.2"
-  },
-  {
     "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
     "homepageUrl": "",
     "isArchived": false,
@@ -1100,29 +1123,6 @@
     "slug": "knowledge-ba46-flow",
     "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
     "version": "v0.9.1"
-  },
-  {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "isArchived": false,
-    "name": "pgdog-dynamic-config",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "pgdog"
-      },
-      {
-        "name": "postgresql"
-      },
-      {
-        "name": "sidecar"
-      }
-    ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
   },
   {
     "description": "",
