@@ -1,181 +1,16 @@
 [
   {
-    "description": "J2XML",
-    "homepageUrl": "http://www.eshiol.it/k3u",
+    "description": "",
+    "homepageUrl": "",
     "isArchived": false,
-    "name": "j2xml",
-    "primaryLanguage": {
-      "name": "PHP"
-    },
-    "repositoryTopics": [
-      {
-        "name": "export"
-      },
-      {
-        "name": "import"
-      },
-      {
-        "name": "joomla-plugin"
-      },
-      {
-        "name": "php"
-      },
-      {
-        "name": "xml"
-      }
-    ],
-    "slug": "j2xml",
-    "url": "https://github.com/gundestrup/j2xml",
-    "version": "v4.5.8"
-  },
-  {
-    "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
-    "homepageUrl": "https://github.com/gundestrup/obsidian-research",
-    "isArchived": false,
-    "name": "obsidian-research",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": [
-      {
-        "name": "arxiv"
-      },
-      {
-        "name": "obsidian-plugin"
-      },
-      {
-        "name": "pmc"
-      },
-      {
-        "name": "pubmed"
-      },
-      {
-        "name": "research"
-      },
-      {
-        "name": "web-of-science"
-      },
-      {
-        "name": "typescript"
-      },
-      {
-        "name": "citations"
-      },
-      {
-        "name": "doi"
-      },
-      {
-        "name": "obsidian"
-      }
-    ],
-    "slug": "obsidian-research",
-    "url": "https://github.com/gundestrup/obsidian-research",
-    "version": "1.4.15"
-  },
-  {
-    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
-    "homepageUrl": "https://github.com/gundestrup/recall",
-    "isArchived": false,
-    "name": "recall",
+    "name": "jekyll-i18n-flow",
     "primaryLanguage": {
       "name": "Ruby"
     },
-    "repositoryTopics": [
-      {
-        "name": "flashcards"
-      },
-      {
-        "name": "learning"
-      },
-      {
-        "name": "rails"
-      }
-    ],
-    "slug": "recall",
-    "url": "https://github.com/gundestrup/recall",
-    "version": "v1.0.1"
-  },
-  {
-    "description": "VS Code companion for Jekyll— Liquid tag autocompletion for imgflow, documents and icon tags",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow-vscode",
-    "isArchived": false,
-    "name": "jekyll-imgflow-vscode",
-    "primaryLanguage": {
-      "name": "TypeScript"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "typescript"
-      },
-      {
-        "name": "vscode-extension"
-      },
-      {
-        "name": "liquid"
-      }
-    ],
-    "slug": "jekyll-imgflow-vscode",
-    "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
-    "version": "v0.2.7"
-  },
-  {
-    "description": "Safely migrate vendor-UI or docker-run containers into reviewed, per-container Docker Compose projects — without data loss",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "stateful-docker-migration-flow",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": [
-      {
-        "name": "bash"
-      },
-      {
-        "name": "docker"
-      },
-      {
-        "name": "docker-compose"
-      },
-      {
-        "name": "migration"
-      },
-      {
-        "name": "nas"
-      },
-      {
-        "name": "portainer"
-      },
-      {
-        "name": "synology"
-      },
-      {
-        "name": "truenas"
-      },
-      {
-        "name": "dockge"
-      },
-      {
-        "name": "komodo"
-      },
-      {
-        "name": "podman"
-      },
-      {
-        "name": "synology-dsm"
-      },
-      {
-        "name": "docker-migration"
-      }
-    ],
-    "slug": "stateful-docker-migration-flow",
-    "url": "https://github.com/gundestrup/stateful-docker-migration-flow",
-    "version": "v0.1.0-beta"
+    "repositoryTopics": null,
+    "slug": "jekyll-i18n-flow",
+    "url": "https://github.com/gundestrup/jekyll-i18n-flow",
+    "version": "v0.1.0"
   },
   {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
@@ -216,27 +51,220 @@
     "version": "v1.4.0"
   },
   {
-    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
-    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
+    "homepageUrl": "",
     "isArchived": false,
-    "name": "pgdog-dynamic-config",
+    "name": "enterprise",
     "primaryLanguage": {
-      "name": "Shell"
+      "name": "Ruby"
     },
     "repositoryTopics": [
       {
-        "name": "pgdog"
+        "name": "recipe-app"
       },
       {
-        "name": "postgresql"
+        "name": "recipes"
       },
       {
-        "name": "sidecar"
+        "name": "ruby-on-rails"
+      },
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "full-text-search"
+      },
+      {
+        "name": "hotwire"
+      },
+      {
+        "name": "i18n"
+      },
+      {
+        "name": "kamal"
+      },
+      {
+        "name": "rails"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "stimulus"
+      },
+      {
+        "name": "turbo"
       }
     ],
-    "slug": "pgdog-dynamic-config",
-    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
-    "version": "0.3.0"
+    "slug": "enterprise",
+    "url": "https://github.com/gundestrup/enterprise",
+    "version": "v1.6.0"
+  },
+  {
+    "description": "Rails app for flashcard categories and learning management with authentication, authorization and quality automation",
+    "homepageUrl": "https://github.com/gundestrup/recall",
+    "isArchived": false,
+    "name": "recall",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "flashcards"
+      },
+      {
+        "name": "learning"
+      },
+      {
+        "name": "rails"
+      }
+    ],
+    "slug": "recall",
+    "url": "https://github.com/gundestrup/recall",
+    "version": "v1.0.1"
+  },
+  {
+    "description": "Jekyll static document generator",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
+    "isArchived": false,
+    "name": "jekyll-documents",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "document-handling-system"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-documents",
+    "url": "https://github.com/gundestrup/jekyll-documents",
+    "version": "v0.12.0"
+  },
+  {
+    "description": "Iconpack gem for Jekyll",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
+    "isArchived": false,
+    "name": "jekyll-icon-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "icon-pack"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "icons"
+      }
+    ],
+    "slug": "jekyll-icon-flow",
+    "url": "https://github.com/gundestrup/jekyll-icon-flow",
+    "version": "v0.2.1"
+  },
+  {
+    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "isArchived": false,
+    "name": "jekyll-fingerprint-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "cache-busting"
+      },
+      {
+        "name": "fingerprinting"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-fingerprint-flow",
+    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
+    "version": "v0.1.2"
+  },
+  {
+    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
+    "isArchived": false,
+    "name": "jekyll-compress-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "brotli"
+      },
+      {
+        "name": "compression"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "zstd"
+      },
+      {
+        "name": "gzip"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "ruby"
+      }
+    ],
+    "slug": "jekyll-compress-flow",
+    "url": "https://github.com/gundestrup/jekyll-compress-flow",
+    "version": "v0.2.2"
   },
   {
     "description": "This MCP server provides tools for listing and retrieving content from different knowledge bases.",
@@ -311,119 +339,101 @@
     "version": "v0.2.2"
   },
   {
-    "description": "Flexible, configurable pagination for Jekyll: filter, sort and group pages or collections by any frontmatter key. Maintained fork of jekyll-paginate-v3.",
+    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
     "homepageUrl": "",
     "isArchived": false,
-    "name": "jekyll-paginate-flow",
+    "name": "Knowledge-BA46-Flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "cobra"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "human-in-the-loop"
+      },
+      {
+        "name": "knowledge-base"
+      },
+      {
+        "name": "knowledge-management"
+      },
+      {
+        "name": "local-llm"
+      },
+      {
+        "name": "markdown"
+      },
+      {
+        "name": "ollama"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "web-dashboard"
+      },
+      {
+        "name": "code-quality"
+      },
+      {
+        "name": "security"
+      }
+    ],
+    "slug": "knowledge-ba46-flow",
+    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
+    "version": "v0.9.1"
+  },
+  {
+    "description": "Medical calculator",
+    "homepageUrl": "https://github.com/gundestrup/MediCalc",
+    "isArchived": false,
+    "name": "MediCalc",
     "primaryLanguage": {
       "name": "Ruby"
     },
     "repositoryTopics": [
       {
-        "name": "jekyll-plugin"
+        "name": "agpl-3-0"
       },
       {
-        "name": "pagination"
+        "name": "calculator"
       },
       {
-        "name": "ruby"
+        "name": "medical"
       },
       {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "jekyll-paginate"
-      }
-    ],
-    "slug": "jekyll-paginate-flow",
-    "url": "https://github.com/gundestrup/jekyll-paginate-flow",
-    "version": "v0.5.0"
-  },
-  {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
-    "description": "Iconpack gem for Jekyll",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-icon-flow",
-    "isArchived": false,
-    "name": "jekyll-icon-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "icon-pack"
-      },
-      {
-        "name": "jekyll-plugin"
+        "name": "rails"
       },
       {
         "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "icons"
       }
     ],
-    "slug": "jekyll-icon-flow",
-    "url": "https://github.com/gundestrup/jekyll-icon-flow",
-    "version": "v0.2.1"
-  },
-  {
-    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
-    "isArchived": false,
-    "name": "jekyll-client-search",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "elasticlunr"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "minisearch"
-      },
-      {
-        "name": "semantic-search"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "search"
-      }
-    ],
-    "slug": "jekyll-client-search",
-    "url": "https://github.com/gundestrup/jekyll-client-search",
-    "version": "v0.10.1"
+    "slug": "medicalc",
+    "url": "https://github.com/gundestrup/MediCalc",
+    "version": "v0.1.0"
   },
   {
     "description": "Go CLI + loopback browser editor that renders per-site logos from a shared SVG {{placeholder}} template and JSON configs — resvg master PNG, then pixel-identical WebP/AVIF/JPEG via cwebp/avifenc.",
@@ -486,6 +496,408 @@
     "slug": "logo-generator-flow",
     "url": "https://github.com/gundestrup/logo-generator-flow",
     "version": "v0.6.1"
+  },
+  {
+    "description": "Jekyll Themes using Bulma and Alpinejs.",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
+    "isArchived": false,
+    "name": "jekyll-theme-flow",
+    "primaryLanguage": {
+      "name": "SCSS"
+    },
+    "repositoryTopics": [
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll-theme"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-theme-flow",
+    "url": "https://github.com/gundestrup/jekyll-theme-flow",
+    "version": "v0.11.1"
+  },
+  {
+    "description": "VS Code companion for Jekyll— Liquid tag autocompletion for imgflow, documents and icon tags",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-imgflow-vscode",
+    "isArchived": false,
+    "name": "jekyll-imgflow-vscode",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "vscode-extension"
+      },
+      {
+        "name": "liquid"
+      }
+    ],
+    "slug": "jekyll-imgflow-vscode",
+    "url": "https://github.com/gundestrup/jekyll-imgflow-vscode",
+    "version": "v0.2.7"
+  },
+  {
+    "description": "Search plugin for Jekyll, using (MiniSearch, ElasticLunr) and semantic search via LLM",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-client-search",
+    "isArchived": false,
+    "name": "jekyll-client-search",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "elasticlunr"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "minisearch"
+      },
+      {
+        "name": "semantic-search"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "search"
+      }
+    ],
+    "slug": "jekyll-client-search",
+    "url": "https://github.com/gundestrup/jekyll-client-search",
+    "version": "v0.10.1"
+  },
+  {
+    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "cred-align-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "credential-manager"
+      },
+      {
+        "name": "forgejo"
+      },
+      {
+        "name": "git"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "secret-management"
+      },
+      {
+        "name": "synchronization"
+      },
+      {
+        "name": "token"
+      },
+      {
+        "name": "ci-cd"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "drift-detection"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "secrets-management"
+      }
+    ],
+    "slug": "cred-align-flow",
+    "url": "https://github.com/gundestrup/cred-align-flow",
+    "version": "v0.2.3"
+  },
+  {
+    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "DiscSelector-flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "alpinejs"
+      },
+      {
+        "name": "bluray"
+      },
+      {
+        "name": "bulma"
+      },
+      {
+        "name": "dvd"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "media-catalog"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "single-binary"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "disc-collection"
+      },
+      {
+        "name": "discgear"
+      }
+    ],
+    "slug": "discselector-flow",
+    "url": "https://github.com/gundestrup/DiscSelector-flow",
+    "version": "v0.1.2"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
+  },
+  {
+    "description": "J2XML",
+    "homepageUrl": "http://www.eshiol.it/k3u",
+    "isArchived": false,
+    "name": "j2xml",
+    "primaryLanguage": {
+      "name": "PHP"
+    },
+    "repositoryTopics": [
+      {
+        "name": "export"
+      },
+      {
+        "name": "import"
+      },
+      {
+        "name": "joomla-plugin"
+      },
+      {
+        "name": "php"
+      },
+      {
+        "name": "xml"
+      }
+    ],
+    "slug": "j2xml",
+    "url": "https://github.com/gundestrup/j2xml",
+    "version": "v4.5.8"
+  },
+  {
+    "description": "Fetch research article metadata from PubMed, PMC, DOI, arXiv, and Web of Science links automatically.",
+    "homepageUrl": "https://github.com/gundestrup/obsidian-research",
+    "isArchived": false,
+    "name": "obsidian-research",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "repositoryTopics": [
+      {
+        "name": "arxiv"
+      },
+      {
+        "name": "obsidian-plugin"
+      },
+      {
+        "name": "pmc"
+      },
+      {
+        "name": "pubmed"
+      },
+      {
+        "name": "research"
+      },
+      {
+        "name": "web-of-science"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "citations"
+      },
+      {
+        "name": "doi"
+      },
+      {
+        "name": "obsidian"
+      }
+    ],
+    "slug": "obsidian-research",
+    "url": "https://github.com/gundestrup/obsidian-research",
+    "version": "1.4.15"
+  },
+  {
+    "description": "Safely migrate vendor-UI or docker-run containers into reviewed, per-container Docker Compose projects — without data loss",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "stateful-docker-migration-flow",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "bash"
+      },
+      {
+        "name": "docker"
+      },
+      {
+        "name": "docker-compose"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "nas"
+      },
+      {
+        "name": "portainer"
+      },
+      {
+        "name": "synology"
+      },
+      {
+        "name": "truenas"
+      },
+      {
+        "name": "dockge"
+      },
+      {
+        "name": "komodo"
+      },
+      {
+        "name": "podman"
+      },
+      {
+        "name": "synology-dsm"
+      },
+      {
+        "name": "docker-migration"
+      }
+    ],
+    "slug": "stateful-docker-migration-flow",
+    "url": "https://github.com/gundestrup/stateful-docker-migration-flow",
+    "version": "v0.1.0-beta"
+  },
+  {
+    "description": "A dynamic sidecar for pgdog that updates the config and userfile",
+    "homepageUrl": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "isArchived": false,
+    "name": "pgdog-dynamic-config",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": [
+      {
+        "name": "pgdog"
+      },
+      {
+        "name": "postgresql"
+      },
+      {
+        "name": "sidecar"
+      }
+    ],
+    "slug": "pgdog-dynamic-config",
+    "url": "https://github.com/gundestrup/pgdog-dynamic-config",
+    "version": "0.3.0"
+  },
+  {
+    "description": "Flexible, configurable pagination for Jekyll: filter, sort and group pages or collections by any frontmatter key. Maintained fork of jekyll-paginate-v3.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "jekyll-paginate-flow",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "pagination"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      },
+      {
+        "name": "jekyll-paginate"
+      }
+    ],
+    "slug": "jekyll-paginate-flow",
+    "url": "https://github.com/gundestrup/jekyll-paginate-flow",
+    "version": "v0.5.0"
   },
   {
     "description": "",
@@ -557,209 +969,6 @@
     "version": "v0.2.0"
   },
   {
-    "description": "Standalone catalog and titlesheet printer for Discgear storage units. A single Go program for Windows, macOS and Linux that runs locally and keeps everything in one folder.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "DiscSelector-flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bluray"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "dvd"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "media-catalog"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "single-binary"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "disc-collection"
-      },
-      {
-        "name": "discgear"
-      }
-    ],
-    "slug": "discselector-flow",
-    "url": "https://github.com/gundestrup/DiscSelector-flow",
-    "version": "v0.1.2"
-  },
-  {
-    "description": "Jekyll Themes using Bulma and Alpinejs.",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-theme-flow",
-    "isArchived": false,
-    "name": "jekyll-theme-flow",
-    "primaryLanguage": {
-      "name": "SCSS"
-    },
-    "repositoryTopics": [
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "jekyll-theme"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-theme-flow",
-    "url": "https://github.com/gundestrup/jekyll-theme-flow",
-    "version": "v0.11.1"
-  },
-  {
-    "description": "Provider-agnostic secret and CI variable synchronization with drift detection across repository hosting platforms.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "cred-align-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "credential-manager"
-      },
-      {
-        "name": "forgejo"
-      },
-      {
-        "name": "git"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "secret-management"
-      },
-      {
-        "name": "synchronization"
-      },
-      {
-        "name": "token"
-      },
-      {
-        "name": "ci-cd"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "devops"
-      },
-      {
-        "name": "drift-detection"
-      },
-      {
-        "name": "github-actions"
-      },
-      {
-        "name": "secrets-management"
-      }
-    ],
-    "slug": "cred-align-flow",
-    "url": "https://github.com/gundestrup/cred-align-flow",
-    "version": "v0.2.3"
-  },
-  {
-    "description": "Self-hosted recipe app: full-text search, ingredients and nutrition, in English and Danish. Rails 8.1, SQLite, Hotwire and Bulma; deploys with Kamal.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "enterprise",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "recipe-app"
-      },
-      {
-        "name": "recipes"
-      },
-      {
-        "name": "ruby-on-rails"
-      },
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "alpinejs"
-      },
-      {
-        "name": "bulma"
-      },
-      {
-        "name": "full-text-search"
-      },
-      {
-        "name": "hotwire"
-      },
-      {
-        "name": "i18n"
-      },
-      {
-        "name": "kamal"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "stimulus"
-      },
-      {
-        "name": "turbo"
-      }
-    ],
-    "slug": "enterprise",
-    "url": "https://github.com/gundestrup/enterprise",
-    "version": "v1.4.0"
-  },
-  {
     "description": "",
     "homepageUrl": "https://aid.borg-collective.eu",
     "isArchived": false,
@@ -812,38 +1021,6 @@
     "version": "v1.2.1"
   },
   {
-    "description": "Content-hash URL cache busting for Jekyll HTML output — drop-in post-write ?v= fingerprinting, no template changes",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "isArchived": false,
-    "name": "jekyll-fingerprint-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "cache-busting"
-      },
-      {
-        "name": "fingerprinting"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-fingerprint-flow",
-    "url": "https://github.com/gundestrup/jekyll-fingerprint-flow",
-    "version": "v0.1.2"
-  },
-  {
     "description": "Tools / scripts that are helpful",
     "homepageUrl": "https://github.com/gundestrup/tools",
     "isArchived": false,
@@ -876,35 +1053,6 @@
     "version": null
   },
   {
-    "description": "Medical calculator",
-    "homepageUrl": "https://github.com/gundestrup/MediCalc",
-    "isArchived": false,
-    "name": "MediCalc",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "calculator"
-      },
-      {
-        "name": "medical"
-      },
-      {
-        "name": "rails"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "medicalc",
-    "url": "https://github.com/gundestrup/MediCalc",
-    "version": "v0.1.0"
-  },
-  {
     "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
     "homepageUrl": "https://solidcraft.io",
     "isArchived": false,
@@ -918,44 +1066,6 @@
     "version": null
   },
   {
-    "description": "Browser compression gem for Jekyll - Brotli (br) - Zstandard (zst) - Gzip (gz)",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-compress-flow",
-    "isArchived": false,
-    "name": "jekyll-compress-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "brotli"
-      },
-      {
-        "name": "compression"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "zstd"
-      },
-      {
-        "name": "gzip"
-      },
-      {
-        "name": "jekyll"
-      },
-      {
-        "name": "ruby"
-      }
-    ],
-    "slug": "jekyll-compress-flow",
-    "url": "https://github.com/gundestrup/jekyll-compress-flow",
-    "version": "v0.2.2"
-  },
-  {
     "description": "Self-hosted Rails error dashboard for full ownership and zero recurring cost.",
     "homepageUrl": "https://anjanj.github.io/rails_error_dashboard/",
     "isArchived": false,
@@ -967,35 +1077,6 @@
     "slug": "rails_error_dashboard",
     "url": "https://github.com/gundestrup/rails_error_dashboard",
     "version": null
-  },
-  {
-    "description": "Jekyll static document generator",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
-    "isArchived": false,
-    "name": "jekyll-documents",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "document-handling-system"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-documents",
-    "url": "https://github.com/gundestrup/jekyll-documents",
-    "version": "v0.11.0"
   },
   {
     "description": "Update Synology's Docker version to the latest Docker",
@@ -1024,19 +1105,6 @@
     "version": null
   },
   {
-    "description": "",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "jekyll-i18n-flow",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": null,
-    "slug": "jekyll-i18n-flow",
-    "url": "https://github.com/gundestrup/jekyll-i18n-flow",
-    "version": "v0.1.0"
-  },
-  {
     "description": "⚡️ Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align images directly in Obsidian. Drag-resize, rename with variables, batch process. WEBP, JPG, PNG, HEIC, TIF.",
     "homepageUrl": "",
     "isArchived": false,
@@ -1061,74 +1129,6 @@
     "slug": "styles",
     "url": "https://github.com/gundestrup/styles",
     "version": "v0.0.3"
-  },
-  {
-    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "Knowledge-BA46-Flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "cobra"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "human-in-the-loop"
-      },
-      {
-        "name": "knowledge-base"
-      },
-      {
-        "name": "knowledge-management"
-      },
-      {
-        "name": "local-llm"
-      },
-      {
-        "name": "markdown"
-      },
-      {
-        "name": "ollama"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "llm"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "web-dashboard"
-      },
-      {
-        "name": "code-quality"
-      },
-      {
-        "name": "security"
-      }
-    ],
-    "slug": "knowledge-ba46-flow",
-    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
-    "version": "v0.9.1"
   },
   {
     "description": "",
