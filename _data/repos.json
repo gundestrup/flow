@@ -1,5 +1,61 @@
 [
   {
+    "description": "Build screens for an AWTRIX NG pixel clock in the browser: Scratch-style blocks or a WYSIWYG editor that write the Berry script, with the clock's emulator in Docker.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "awtrix-blocks-flow",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "repositoryTopics": [
+      {
+        "name": "awtrix"
+      },
+      {
+        "name": "awtrix-ng"
+      },
+      {
+        "name": "berry"
+      },
+      {
+        "name": "block-programming"
+      },
+      {
+        "name": "blockly"
+      },
+      {
+        "name": "docker"
+      },
+      {
+        "name": "emulator"
+      },
+      {
+        "name": "javascript"
+      },
+      {
+        "name": "pixel-clock"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "smart-home"
+      },
+      {
+        "name": "tc001"
+      },
+      {
+        "name": "ulanzi"
+      },
+      {
+        "name": "wysiwyg-editor"
+      }
+    ],
+    "slug": "awtrix-blocks-flow",
+    "url": "https://github.com/gundestrup/awtrix-blocks-flow",
+    "version": "v0.2.0"
+  },
+  {
     "description": "",
     "homepageUrl": "",
     "isArchived": false,
@@ -11,6 +67,129 @@
     "slug": "jekyll-i18n-flow",
     "url": "https://github.com/gundestrup/jekyll-i18n-flow",
     "version": "v0.1.0"
+  },
+  {
+    "description": "Jekyll static document generator",
+    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
+    "isArchived": false,
+    "name": "jekyll-documents",
+    "primaryLanguage": {
+      "name": "Ruby"
+    },
+    "repositoryTopics": [
+      {
+        "name": "document-handling-system"
+      },
+      {
+        "name": "jekyll-plugin"
+      },
+      {
+        "name": "ruby"
+      },
+      {
+        "name": "rubygem"
+      },
+      {
+        "name": "jekyll"
+      }
+    ],
+    "slug": "jekyll-documents",
+    "url": "https://github.com/gundestrup/jekyll-documents",
+    "version": "v0.12.0"
+  },
+  {
+    "description": "Update Synology's Docker version to the latest Docker",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "synology-docker",
+    "primaryLanguage": {
+      "name": "Shell"
+    },
+    "repositoryTopics": null,
+    "slug": "synology-docker",
+    "url": "https://github.com/gundestrup/synology-docker",
+    "version": null
+  },
+  {
+    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "Knowledge-BA46-Flow",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "repositoryTopics": [
+      {
+        "name": "agpl-3-0"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "cobra"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "golang"
+      },
+      {
+        "name": "human-in-the-loop"
+      },
+      {
+        "name": "knowledge-base"
+      },
+      {
+        "name": "knowledge-management"
+      },
+      {
+        "name": "local-llm"
+      },
+      {
+        "name": "markdown"
+      },
+      {
+        "name": "ollama"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "web-dashboard"
+      },
+      {
+        "name": "code-quality"
+      },
+      {
+        "name": "security"
+      }
+    ],
+    "slug": "knowledge-ba46-flow",
+    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
+    "version": "v0.9.1"
+  },
+  {
+    "description": "Borg-Collective Flow software overview",
+    "homepageUrl": "",
+    "isArchived": false,
+    "name": "flow",
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "repositoryTopics": null,
+    "slug": "flow",
+    "url": "https://github.com/gundestrup/flow",
+    "version": null
   },
   {
     "description": "ImgFlow provides automatic image optimization for Jekyll with support for multiple providers (Sharp, Imgproxy, ImageMagick, LibVips), multiple formats (AVIF, WebP, PNG, JPG), and responsive image generation with modern picture tags.",
@@ -134,35 +313,6 @@
     "slug": "recall",
     "url": "https://github.com/gundestrup/recall",
     "version": "v1.0.1"
-  },
-  {
-    "description": "Jekyll static document generator",
-    "homepageUrl": "https://github.com/gundestrup/jekyll-documents",
-    "isArchived": false,
-    "name": "jekyll-documents",
-    "primaryLanguage": {
-      "name": "Ruby"
-    },
-    "repositoryTopics": [
-      {
-        "name": "document-handling-system"
-      },
-      {
-        "name": "jekyll-plugin"
-      },
-      {
-        "name": "ruby"
-      },
-      {
-        "name": "rubygem"
-      },
-      {
-        "name": "jekyll"
-      }
-    ],
-    "slug": "jekyll-documents",
-    "url": "https://github.com/gundestrup/jekyll-documents",
-    "version": "v0.12.0"
   },
   {
     "description": "Iconpack gem for Jekyll",
@@ -337,74 +487,6 @@
     "slug": "website-vitals-flow",
     "url": "https://github.com/gundestrup/website-vitals-flow",
     "version": "v0.2.2"
-  },
-  {
-    "description": "KBM-flow (Go CLI + local web dashboard, alpha): (1) knowledge curator for knowledge-base-mcp-server — scans Markdown, LLM-assisted fixes, human-reviewed applies; (2) dev dashboard — GitHub/Forgejo PRs & CI, Sonar/Semgrep/Codecov/CodeFactor, gem/npm/Node drift. Read-only.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "Knowledge-BA46-Flow",
-    "primaryLanguage": {
-      "name": "Go"
-    },
-    "repositoryTopics": [
-      {
-        "name": "agpl-3-0"
-      },
-      {
-        "name": "cli"
-      },
-      {
-        "name": "cobra"
-      },
-      {
-        "name": "go"
-      },
-      {
-        "name": "golang"
-      },
-      {
-        "name": "human-in-the-loop"
-      },
-      {
-        "name": "knowledge-base"
-      },
-      {
-        "name": "knowledge-management"
-      },
-      {
-        "name": "local-llm"
-      },
-      {
-        "name": "markdown"
-      },
-      {
-        "name": "ollama"
-      },
-      {
-        "name": "sqlite"
-      },
-      {
-        "name": "llm"
-      },
-      {
-        "name": "model-context-protocol"
-      },
-      {
-        "name": "self-hosted"
-      },
-      {
-        "name": "web-dashboard"
-      },
-      {
-        "name": "code-quality"
-      },
-      {
-        "name": "security"
-      }
-    ],
-    "slug": "knowledge-ba46-flow",
-    "url": "https://github.com/gundestrup/Knowledge-BA46-Flow",
-    "version": "v0.9.1"
   },
   {
     "description": "Medical calculator",
@@ -706,19 +788,6 @@
     "version": "v0.1.2"
   },
   {
-    "description": "Borg-Collective Flow software overview",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "flow",
-    "primaryLanguage": {
-      "name": "CSS"
-    },
-    "repositoryTopics": null,
-    "slug": "flow",
-    "url": "https://github.com/gundestrup/flow",
-    "version": null
-  },
-  {
     "description": "J2XML",
     "homepageUrl": "http://www.eshiol.it/k3u",
     "isArchived": false,
@@ -913,62 +982,6 @@
     "version": "v0.3.1"
   },
   {
-    "description": "Build screens for an AWTRIX NG pixel clock in the browser: Scratch-style blocks or a WYSIWYG editor that write the Berry script, with the clock's emulator in Docker.",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "awtrix-blocks-flow",
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "repositoryTopics": [
-      {
-        "name": "awtrix"
-      },
-      {
-        "name": "awtrix-ng"
-      },
-      {
-        "name": "berry"
-      },
-      {
-        "name": "block-programming"
-      },
-      {
-        "name": "blockly"
-      },
-      {
-        "name": "docker"
-      },
-      {
-        "name": "emulator"
-      },
-      {
-        "name": "javascript"
-      },
-      {
-        "name": "pixel-clock"
-      },
-      {
-        "name": "python"
-      },
-      {
-        "name": "smart-home"
-      },
-      {
-        "name": "tc001"
-      },
-      {
-        "name": "ulanzi"
-      },
-      {
-        "name": "wysiwyg-editor"
-      }
-    ],
-    "slug": "awtrix-blocks-flow",
-    "url": "https://github.com/gundestrup/awtrix-blocks-flow",
-    "version": "v0.2.0"
-  },
-  {
     "description": "",
     "homepageUrl": "https://aid.borg-collective.eu",
     "isArchived": false,
@@ -1076,19 +1089,6 @@
     "repositoryTopics": null,
     "slug": "rails_error_dashboard",
     "url": "https://github.com/gundestrup/rails_error_dashboard",
-    "version": null
-  },
-  {
-    "description": "Update Synology's Docker version to the latest Docker",
-    "homepageUrl": "",
-    "isArchived": false,
-    "name": "synology-docker",
-    "primaryLanguage": {
-      "name": "Shell"
-    },
-    "repositoryTopics": null,
-    "slug": "synology-docker",
-    "url": "https://github.com/gundestrup/synology-docker",
     "version": null
   },
   {
